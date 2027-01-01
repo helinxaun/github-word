@@ -1,0 +1,19 @@
+﻿exp_id,group,label,value,val_acc,val_loss,test_acc,test_top3_acc,best_epoch,epochs_run,stopped_early,total_time_sec,avg_epoch_time_sec,total_params,trainable_params,model,pretrained,freeze_backbone,optimizer,lr,batch_size,weight_decay,label_smoothing,aug,dropout_resnet
+R0,base,"参考配置 R0（AdamW, lr=3e-4, bs=32, full, 预训练微调）",—,0.955272,0.243888,0.948963,0.992026,11,15,False,233.22,15.49,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.0001,0.1,full,0.0
+A1,lr,学习率 lr=1e-4,1e-4,0.966454,0.238011,0.950558,0.99362,12,15,False,219.06,14.53,11181642,11181642,resnet18,True,False,adamw,0.0001,32,0.0001,0.1,full,0.0
+A3,lr,学习率 lr=1e-3,1e-3,0.939297,0.260274,0.934609,0.990431,15,15,False,244.56,16.15,11181642,11181642,resnet18,True,False,adamw,0.001,32,0.0001,0.1,full,0.0
+A4,lr,学习率 lr=3e-3,3e-3,0.795527,0.677885,0.76555,0.947368,15,15,False,235.19,15.55,11181642,11181642,resnet18,True,False,adamw,0.003,32,0.0001,0.1,full,0.0
+B1,batch,批大小 batch=16,16,0.955272,0.214654,0.948963,0.984051,9,14,True,231.29,16.43,11181642,11181642,resnet18,True,False,adamw,0.0003,16,0.0001,0.1,full,0.0
+B3,batch,批大小 batch=64,64,0.960064,0.240809,0.950558,0.99362,12,15,False,246.17,16.31,11181642,11181642,resnet18,True,False,adamw,0.0003,64,0.0001,0.1,full,0.0
+C1,opt,"SGD+Momentum(0.9), lr=1e-3",SGD lr=1e-3,0.955272,0.269083,0.944179,0.985646,10,15,True,237.62,15.76,11181642,11181642,resnet18,True,False,sgd,0.001,32,0.0001,0.1,full,0.0
+C2,opt,优化器 Adam（lr=3e-4）,Adam,0.956869,0.240047,0.953748,0.992026,11,15,False,236.81,15.7,11181642,11181642,resnet18,True,False,adam,0.0003,32,0.0001,0.1,full,0.0
+C3,opt,权重衰减 wd=1e-2,wd=1e-2,0.953674,0.229115,0.952153,0.992026,15,15,False,237.7,15.76,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.01,0.1,full,0.0
+C4,opt,关闭标签平滑 label_smoothing=0,LS=0,0.950479,0.17401,0.948963,0.990431,15,15,False,209.34,13.91,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.0001,0.0,full,0.0
+C5,opt,分类头 Dropout p=0.3,Dropout 0.3,0.963259,0.220957,0.956938,0.992026,11,15,False,150.69,9.99,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.0001,0.1,full,0.3
+D0,aug,无数据增强 aug=none,none,0.955272,0.293218,0.942584,0.987241,11,15,False,88.84,5.88,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.0001,0.1,none,0.0
+D1,aug,仅随机裁剪+翻转 aug=flip,flip,0.963259,0.231216,0.945774,0.988836,15,15,False,89.65,5.91,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.0001,0.1,flip,0.0
+D2,aug,裁剪+翻转+旋转 aug=basic,basic,0.961661,0.218584,0.948963,0.995215,13,15,False,87.46,5.77,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.0001,0.1,basic,0.0
+D4,aug,强增强 aug=strong,strong,0.944089,0.275958,0.936204,0.990431,14,15,False,110.06,7.28,11181642,11181642,resnet18,True,False,adamw,0.0003,32,0.0001,0.1,strong,0.0
+E1,pre,ResNet-18 从头训练（无预训练权重）,scratch,0.763578,0.748901,0.749601,0.953748,15,15,False,105.88,7.0,11181642,11181642,resnet18,False,False,adamw,0.0003,32,0.0001,0.1,full,0.0
+E2,pre,预训练骨干冻结，仅训练分类头,frozen,0.91853,0.480256,0.912281,0.982456,13,15,False,102.26,6.77,11181642,5130,resnet18,True,True,adamw,0.0003,32,0.0001,0.1,full,0.0
+E3,pre,FruitLeNet 小型 CNN 从头训练,FruitLeNet,0.613419,1.128324,0.62201,0.888357,13,15,False,108.03,7.19,654890,654890,fruitlenet,False,False,adamw,0.0003,32,0.0001,0.1,full,0.0

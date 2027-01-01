@@ -1,0 +1,8 @@
+﻿file,path,status,top1_class,top1_zh,top1_conf,top2_class,top2_zh,top2_conf,top3_class,top3_zh,top3_conf
+corrupt_truncated.jpg,D:\大数据上机作业\深度学习\课程设计\实验资料\dataset\robustness_cases\mixed_folder\corrupt_truncated.jpg,读取失败(OSError: Truncated File Read),,,,,,,,,
+gray_mode.png,D:\大数据上机作业\深度学习\课程设计\实验资料\dataset\robustness_cases\mixed_folder\gray_mode.png,ok,apple,苹果,0.32007,watermelon,西瓜,0.277889,mango,芒果,0.122872
+rgba_alpha.png,D:\大数据上机作业\深度学习\课程设计\实验资料\dataset\robustness_cases\mixed_folder\rgba_alpha.png,ok,mango,芒果,0.434841,apple,苹果,0.354285,strawberry,草莓,0.041102
+strip_600x20.png,D:\大数据上机作业\深度学习\课程设计\实验资料\dataset\robustness_cases\mixed_folder\strip_600x20.png,ok,banana,香蕉,0.402157,watermelon,西瓜,0.254776,cherry,樱桃,0.087783
+tiny_1x1.png,D:\大数据上机作业\深度学习\课程设计\实验资料\dataset\robustness_cases\mixed_folder\tiny_1x1.png,ok,orange,橙子,0.385867,banana,香蕉,0.198532,watermelon,西瓜,0.19311
+valid_apple.jpg,D:\大数据上机作业\深度学习\课程设计\实验资料\dataset\robustness_cases\mixed_folder\valid_apple.jpg,ok,mango,芒果,0.434841,apple,苹果,0.354285,strawberry,草莓,0.041102
+zero_bytes.jpg,D:\大数据上机作业\深度学习\课程设计\实验资料\dataset\robustness_cases\mixed_folder\zero_bytes.jpg,读取失败(UnidentifiedImageError: cannot identify image file 'D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_c),,,,,,,,,

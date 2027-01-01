@@ -1,0 +1,16 @@
+{
+  "resnet18_finetune": {
+    "gpu_batch1_ms": 3.612848000290493,
+    "gpu_batch32_ms": 0.7121649479813641,
+    "cpu_batch1_ms": 18.746699998155236,
+    "device": "cuda",
+    "weights_mb": 42.73
+  },
+  "fruitlenet": {
+    "gpu_batch1_ms": 1.0599306675915918,
+    "gpu_batch32_ms": 0.6560673437585745,
+    "cpu_batch1_ms": 8.49628500873223,
+    "device": "cuda",
+    "weights_mb": 2.51
+  }
+}

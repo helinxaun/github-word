@@ -1,0 +1,12 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 开发期临时文件
+code/_scratch/
+outputs/logs/_report_pass1.*
+
+# 对照实验的中间权重（可由 04_experiments.py 重新生成；主模型权重已随仓库提交）
+outputs/models/exp_*.pth
+outputs/models/oom_fallback_demo_best.pth

@@ -1,0 +1,14 @@
+[PASS] 单张正常图片推理  (rc=0)
+[PASS] 文件夹混入损坏图/非图片/异常尺寸图  (rc=0)
+[PASS] 输入路径不存在  (rc=2)
+[PASS] 权重文件路径错误  (rc=2)
+[PASS] 权重文件损坏  (rc=2)
+[PASS] 文件夹内没有图片  (rc=0)
+[PASS] 类别目录缺失
+[PASS] 类别目录为空
+[PASS] 配置文件不存在  (rc=2)
+[PASS] 未知配置项  (rc=2)
+[PASS] 显存不足自动降级（batch_size=8192 触发 OOM）  (rc=0)
+  OOM 降级记录：5 次降级，最终 batch_size=256
+
+测试完成：11/11 项通过；记录已写入 outputs/logs/robustness_test.txt

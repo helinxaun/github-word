@@ -1,0 +1,38 @@
+{
+  "note": "FruitLeNet 学习率与正则化预实验（25~30 轮预算，验证集 626 张，seed=42，batch=32，AdamW，余弦退火，aug=full，标签平滑 0.1，AMP）。原始 stdout 日志保存在 outputs/logs/pilot_fl_*.log，权重与逐轮历史已在确定主配置后清理。",
+  "pilots": [
+    {
+      "run_name": "fruitlenet_pilot_lr1e3",
+      "lr": 0.001,
+      "dropout": 0.3,
+      "epochs": 25,
+      "best_epoch": 24,
+      "best_val_acc": 0.6837,
+      "best_val_loss": 0.9535,
+      "total_time_sec": 154.4,
+      "log": "outputs/logs/pilot_fl_lr1e3.log"
+    },
+    {
+      "run_name": "fruitlenet_pilot_lr3e3",
+      "lr": 0.003,
+      "dropout": 0.3,
+      "epochs": 25,
+      "best_epoch": 24,
+      "best_val_acc": 0.631,
+      "best_val_loss": 1.0658,
+      "total_time_sec": 147.1,
+      "log": "outputs/logs/pilot_fl_lr3e3.log"
+    },
+    {
+      "run_name": "fruitlenet_pilot_do15",
+      "lr": 0.001,
+      "dropout": 0.15,
+      "epochs": 30,
+      "best_epoch": 30,
+      "best_val_acc": 0.7125,
+      "best_val_loss": 0.9196,
+      "total_time_sec": 178.8,
+      "log": "outputs/logs/pilot_fl_do15.log"
+    }
+  ]
+}

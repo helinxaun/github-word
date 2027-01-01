@@ -1,0 +1,11 @@
+﻿,apple,avocado,banana,cherry,kiwi,mango,orange,pineapple,strawberry,watermelon
+apple,47,0,0,2,0,3,0,0,0,0
+avocado,0,67,0,0,0,0,0,0,0,0
+banana,0,1,65,0,0,0,0,1,0,0
+cherry,1,2,0,60,0,0,0,0,4,0
+kiwi,0,0,0,0,64,3,0,0,0,0
+mango,0,0,1,0,0,60,2,1,0,0
+orange,0,2,1,0,0,0,60,0,1,0
+pineapple,0,0,1,0,0,0,1,49,0,0
+strawberry,0,0,0,0,0,0,0,0,63,0
+watermelon,0,0,0,0,0,0,0,0,0,65

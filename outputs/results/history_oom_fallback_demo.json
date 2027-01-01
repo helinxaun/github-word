@@ -1,0 +1,120 @@
+{
+  "run_name": "oom_fallback_demo",
+  "config": {
+    "run_name": "oom_fallback_demo",
+    "model": "resnet18",
+    "pretrained": true,
+    "freeze_backbone": false,
+    "num_classes": 10,
+    "image_size": 224,
+    "resize_size": 256,
+    "batch_size": 256,
+    "epochs": 1,
+    "optimizer": "adamw",
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "eta_min": 1e-06,
+    "label_smoothing": 0.1,
+    "aug": "full",
+    "dropout": 0.3,
+    "dropout_resnet": 0.0,
+    "amp": true,
+    "early_stopping_patience": 0,
+    "early_stopping_min_delta": 0.0,
+    "seed": 42,
+    "num_workers": 2,
+    "device": "auto",
+    "data_dir": "D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\processed"
+  },
+  "class_names": [
+    "apple",
+    "avocado",
+    "banana",
+    "cherry",
+    "kiwi",
+    "mango",
+    "orange",
+    "pineapple",
+    "strawberry",
+    "watermelon"
+  ],
+  "total_params": 11181642,
+  "trainable_params": 11181642,
+  "device": "cuda",
+  "amp": true,
+  "seed": 42,
+  "torch_version": "2.9.1+cu128",
+  "env": {
+    "python": "3.12.10",
+    "torch": "2.9.1+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "cudnn": 91002,
+    "device_count": 1,
+    "platform": "win32",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_memory_gb": 6.0,
+    "gpu_capability": "8.9"
+  },
+  "epoch": [
+    1
+  ],
+  "lr": [
+    0.0003
+  ],
+  "train_loss": [
+    1.639963
+  ],
+  "train_acc": [
+    0.651757
+  ],
+  "val_loss": [
+    0.549893
+  ],
+  "val_acc": [
+    0.848243
+  ],
+  "epoch_time_sec": [
+    23.471
+  ],
+  "best": {
+    "epoch": 1,
+    "val_acc": 0.8482428115015974,
+    "val_loss": 0.5498927264167859,
+    "checkpoint": "D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\models\\oom_fallback_demo_best.pth"
+  },
+  "stopped_early": false,
+  "epochs_run": 1,
+  "total_time_sec": 23.62,
+  "avg_epoch_time_sec": 23.47,
+  "gpu_peak_mem_mb": 3319.1,
+  "oom_fallback": [
+    {
+      "failed_batch_size": 8192,
+      "new_batch_size": 4096,
+      "error": "CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the "
+    },
+    {
+      "failed_batch_size": 4096,
+      "new_batch_size": 2048,
+      "error": "CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the "
+    },
+    {
+      "failed_batch_size": 2048,
+      "new_batch_size": 1024,
+      "error": "CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the "
+    },
+    {
+      "failed_batch_size": 1024,
+      "new_batch_size": 512,
+      "error": "CUDA out of memory. Tried to allocate 392.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of th"
+    },
+    {
+      "failed_batch_size": 512,
+      "new_batch_size": 256,
+      "error": "Caught AcceleratorError in pin memory thread for device 0."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# 基于卷积神经网络的水果图像分类 —— 课程设计环境依赖
+# 验证环境：Windows 11 + Python 3.12.10 + NVIDIA RTX 4050 Laptop GPU (CUDA 12.8)
+#
+# 安装命令（GPU 版 PyTorch 需指定 cu128 源，见 README 第三节）：
+#   pip install -r requirements.txt
+
+# ---- 深度学习框架 ----
+torch==2.9.1
+torchvision==0.24.1
+
+# ---- 科学计算与数据处理 ----
+numpy==2.5.1
+pandas==3.0.3
+scikit-learn==1.10.0
+scipy==1.18.1
+Pillow==12.3.0
+PyYAML==6.0.3
+
+# ---- 可视化 ----
+matplotlib==3.11.1
+
+# ---- 报告生成（仅生成 docx / pdf 时需要）----
+python-docx==1.2.0
+PyMuPDF==1.28.2
+pywin32==312        ; sys_platform == "win32"    # 调用本机 Word 导出 PDF

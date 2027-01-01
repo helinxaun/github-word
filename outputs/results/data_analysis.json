@@ -1,0 +1,134 @@
+{
+  "class_distribution": {
+    "total": 3131,
+    "max_class": "kiwi",
+    "min_class": "pineapple",
+    "imbalance_ratio": 1.30859375
+  },
+  "split_sizes": {
+    "train": 1878,
+    "val": 626,
+    "test": 627
+  },
+  "per_class_stats": {
+    "apple": {
+      "train": 156,
+      "val": 52,
+      "test": 52
+    },
+    "avocado": {
+      "train": 200,
+      "val": 67,
+      "test": 67
+    },
+    "banana": {
+      "train": 200,
+      "val": 67,
+      "test": 67
+    },
+    "cherry": {
+      "train": 199,
+      "val": 66,
+      "test": 67
+    },
+    "kiwi": {
+      "train": 201,
+      "val": 67,
+      "test": 67
+    },
+    "mango": {
+      "train": 193,
+      "val": 64,
+      "test": 64
+    },
+    "orange": {
+      "train": 191,
+      "val": 64,
+      "test": 64
+    },
+    "pineapple": {
+      "train": 154,
+      "val": 51,
+      "test": 51
+    },
+    "strawberry": {
+      "train": 188,
+      "val": 63,
+      "test": 63
+    },
+    "watermelon": {
+      "train": 196,
+      "val": 65,
+      "test": 65
+    }
+  },
+  "size_stats": {
+    "n_valid": 3325,
+    "distinct_sizes": 286,
+    "width": {
+      "min": 139,
+      "median": 259.0,
+      "max": 453
+    },
+    "height": {
+      "min": 111,
+      "median": 194.0,
+      "max": 363
+    },
+    "short_side": {
+      "min": 111,
+      "median": 186.0,
+      "max": 225
+    },
+    "aspect_ratio": {
+      "min": 0.38292011019283745,
+      "median": 1.3350515463917525,
+      "max": 4.081081081081081
+    },
+    "top5_sizes": [
+      [
+        "275x183",
+        573
+      ],
+      [
+        "225x225",
+        525
+      ],
+      [
+        "259x194",
+        300
+      ],
+      [
+        "300x168",
+        217
+      ],
+      [
+        "183x275",
+        177
+      ]
+    ]
+  },
+  "raw_size_stats": {
+    "width_min": 1,
+    "width_max": 453,
+    "width_median": 259.0,
+    "height_min": 1,
+    "height_max": 363,
+    "height_median": 194.0,
+    "distinct_sizes": 287
+  },
+  "palette_mode_count": 26,
+  "extreme_aspect_count": 2,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  }
+}

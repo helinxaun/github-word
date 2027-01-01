@@ -1,0 +1,2 @@
+﻿file,path,status,top1_class,top1_zh,top1_conf,top2_class,top2_zh,top2_conf,top3_class,top3_zh,top3_conf
+apple_002.jpg,..\dataset\processed\test\apple\apple_002.jpg,ok,apple,苹果,0.813006,orange,橙子,0.049892,strawberry,草莓,0.024982

@@ -1,0 +1,4 @@
+权重：resnet18_finetune_best.pth（模型 resnet18，输入 224×224）  设备：cuda
+共 1 张图片：成功 1 张，失败 0 张；总耗时 272.8 ms，单张端到端中位时延 9.9 ms
+  apple_002.jpg            Top1: apple(苹果) 0.8130  Top2: orange(橙子) 0.0499  Top3: strawberry(草莓) 0.0250
+结果已保存：..\outputs\results\inference_single_test.csv

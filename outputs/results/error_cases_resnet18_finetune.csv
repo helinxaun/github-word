@@ -1,0 +1,9 @@
+﻿relpath,true,pred,confidence,second,second_conf,true_prob,top3
+test/cherry/cherry_029.jpg,cherry,avocado,0.8419504165649414,cherry,0.11412981152534485,0.11412981152534485,avocado:0.842|cherry:0.114|banana:0.013
+test/cherry/cherry_044.jpg,cherry,strawberry,0.8222556114196777,pineapple,0.05634928494691849,0.02873922325670719,strawberry:0.822|pineapple:0.056|orange:0.037
+test/apple/apple_014.jpg,apple,mango,0.7476166486740112,apple,0.07923050224781036,0.07923050224781036,mango:0.748|apple:0.079|cherry:0.052
+test/pineapple/pineapple_015.jpg,pineapple,orange,0.7392892837524414,pineapple,0.11731164902448654,0.11731164902448654,orange:0.739|pineapple:0.117|strawberry:0.039
+test/apple/apple_010.jpg,apple,cherry,0.7118075489997864,apple,0.18141058087348938,0.18141058087348938,cherry:0.712|apple:0.181|orange:0.019
+test/kiwi/kiwi_064.jpg,kiwi,mango,0.6767759323120117,avocado,0.09022347629070282,0.04443319886922836,mango:0.677|avocado:0.090|banana:0.068
+test/orange/orange_029.jpg,orange,banana,0.6564127802848816,orange,0.08993682265281677,0.08993682265281677,banana:0.656|orange:0.090|mango:0.063
+test/mango/mango_011.jpg,mango,orange,0.5601425766944885,watermelon,0.10692859441041946,0.024779850617051125,orange:0.560|watermelon:0.107|pineapple:0.084

@@ -1,0 +1,14 @@
+{
+  "total_params": 11181642,
+  "trainable_params": 11181642,
+  "total_macs": 1813566464,
+  "total_flops": 3627132928,
+  "macs_m": 1813.566,
+  "flops_g": 3.627,
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "final_rf": 3427
+}

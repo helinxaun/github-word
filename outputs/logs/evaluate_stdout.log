@@ -1,0 +1,29 @@
+C:\Users\33558\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\33558\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+
+===== 评估 resnet18_finetune =====
+测试集 n=627  acc=0.9569  top3=0.9936  loss=0.2360
+宏平均 P/R/F1 = 0.9582/0.9561/0.9565   加权 F1 = 0.9568
+错误率最高的类别组合：
+  cherry → strawberry: 4 张（占真实类 6.0%）
+  apple → mango: 3 张（占真实类 5.8%）
+  kiwi → mango: 3 张（占真实类 4.5%）
+  apple → cherry: 2 张（占真实类 3.8%）
+  mango → orange: 2 张（占真实类 3.1%）
+
+===== 评估 fruitlenet =====
+测试集 n=627  acc=0.7416  top3=0.9442  loss=0.7923
+宏平均 P/R/F1 = 0.7415/0.7404/0.7364   加权 F1 = 0.7380
+错误率最高的类别组合：
+  mango → banana: 16 张（占真实类 25.0%）
+  cherry → strawberry: 8 张（占真实类 11.9%）
+  avocado → kiwi: 7 张（占真实类 10.4%）
+  banana → mango: 7 张（占真实类 10.4%）
+  apple → strawberry: 6 张（占真实类 11.5%）
+
+模型对比表已写入 outputs/results/model_comparison.csv
+              run  total_params   macs_m  val_acc  test_acc  macro_f1  train_time_sec  gpu_batch1_ms
+resnet18_finetune      11181642 1813.566 0.968051  0.956938   0.95649          165.34       3.612848
+       fruitlenet        654890  994.413 0.776358  0.741627   0.73640          372.75       1.059931

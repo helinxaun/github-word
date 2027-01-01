@@ -1,0 +1,65 @@
+{
+  "classes": [
+    "apple",
+    "avocado",
+    "banana",
+    "cherry",
+    "kiwi",
+    "mango",
+    "orange",
+    "pineapple",
+    "strawberry",
+    "watermelon"
+  ],
+  "class_to_idx": {
+    "apple": 0,
+    "avocado": 1,
+    "banana": 2,
+    "cherry": 3,
+    "kiwi": 4,
+    "mango": 5,
+    "orange": 6,
+    "pineapple": 7,
+    "strawberry": 8,
+    "watermelon": 9
+  },
+  "idx_to_class": {
+    "0": "apple",
+    "1": "avocado",
+    "2": "banana",
+    "3": "cherry",
+    "4": "kiwi",
+    "5": "mango",
+    "6": "orange",
+    "7": "pineapple",
+    "8": "strawberry",
+    "9": "watermelon"
+  },
+  "display_names_zh": {
+    "apple": "苹果",
+    "avocado": "牛油果",
+    "banana": "香蕉",
+    "cherry": "樱桃",
+    "kiwi": "猕猴桃",
+    "mango": "芒果",
+    "orange": "橙子",
+    "pineapple": "菠萝",
+    "strawberry": "草莓",
+    "watermelon": "西瓜"
+  },
+  "raw_folder_aliases": {
+    "apple": "apple",
+    "avocado": "avocado",
+    "banana": "banana",
+    "cherry": "cherry",
+    "kiwi": "kiwi",
+    "mango": "mango",
+    "orange": "orange",
+    "pinenapple": "pineapple",
+    "pineapple": "pineapple",
+    "stawberries": "strawberry",
+    "strawberries": "strawberry",
+    "watermelon": "watermelon"
+  },
+  "num_classes": 10
+}

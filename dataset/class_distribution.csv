@@ -1,0 +1,11 @@
+﻿class,train,val,test,total
+apple,156,52,52,260
+avocado,200,67,67,334
+banana,200,67,67,334
+cherry,199,66,67,332
+kiwi,201,67,67,335
+mango,193,64,64,321
+orange,191,64,64,319
+pineapple,154,51,51,256
+strawberry,188,63,63,314
+watermelon,196,65,65,326

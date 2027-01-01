@@ -1,0 +1,310 @@
+{
+  "n_test": 627,
+  "n_correct": 600,
+  "n_wrong": 27,
+  "acc": 0.9569377990430622,
+  "top3_acc": 0.9936204146730463,
+  "loss": 0.23595331065012126,
+  "correct_conf_mean": 0.8700541257858276,
+  "correct_conf_median": 0.9104695916175842,
+  "wrong_conf_mean": 0.5393106937408447,
+  "wrong_conf_median": 0.5242553353309631,
+  "wrong_conf_max": 0.8419504165649414,
+  "wrong_high_conf_count_ge_0.9": 0,
+  "macro_precision": 0.9582073274079915,
+  "macro_recall": 0.9560525989959704,
+  "macro_f1": 0.9564898722357033,
+  "weighted_precision": 0.9579721888459166,
+  "weighted_recall": 0.9569377990430622,
+  "weighted_f1": 0.9568173216834391,
+  "class_names": [
+    "apple",
+    "avocado",
+    "banana",
+    "cherry",
+    "kiwi",
+    "mango",
+    "orange",
+    "pineapple",
+    "strawberry",
+    "watermelon"
+  ],
+  "per_class": [
+    {
+      "class": "apple",
+      "class_zh": "苹果",
+      "precision": 0.9791666666666666,
+      "recall": 0.9038461538461539,
+      "f1": 0.94,
+      "support": 52
+    },
+    {
+      "class": "avocado",
+      "class_zh": "牛油果",
+      "precision": 0.9305555555555556,
+      "recall": 1.0,
+      "f1": 0.9640287769784173,
+      "support": 67
+    },
+    {
+      "class": "banana",
+      "class_zh": "香蕉",
+      "precision": 0.9558823529411765,
+      "recall": 0.9701492537313433,
+      "f1": 0.9629629629629629,
+      "support": 67
+    },
+    {
+      "class": "cherry",
+      "class_zh": "樱桃",
+      "precision": 0.967741935483871,
+      "recall": 0.8955223880597015,
+      "f1": 0.9302325581395349,
+      "support": 67
+    },
+    {
+      "class": "kiwi",
+      "class_zh": "猕猴桃",
+      "precision": 1.0,
+      "recall": 0.9552238805970149,
+      "f1": 0.9770992366412213,
+      "support": 67
+    },
+    {
+      "class": "mango",
+      "class_zh": "芒果",
+      "precision": 0.9090909090909091,
+      "recall": 0.9375,
+      "f1": 0.9230769230769231,
+      "support": 64
+    },
+    {
+      "class": "orange",
+      "class_zh": "橙子",
+      "precision": 0.9523809523809523,
+      "recall": 0.9375,
+      "f1": 0.9448818897637795,
+      "support": 64
+    },
+    {
+      "class": "pineapple",
+      "class_zh": "菠萝",
+      "precision": 0.9607843137254902,
+      "recall": 0.9607843137254902,
+      "f1": 0.9607843137254902,
+      "support": 51
+    },
+    {
+      "class": "strawberry",
+      "class_zh": "草莓",
+      "precision": 0.9264705882352942,
+      "recall": 1.0,
+      "f1": 0.9618320610687023,
+      "support": 63
+    },
+    {
+      "class": "watermelon",
+      "class_zh": "西瓜",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 65
+    }
+  ],
+  "confusion_matrix": [
+    [
+      47,
+      0,
+      0,
+      2,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      67,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      65,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      60,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      64,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      60,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      60,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      49,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      63,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65
+    ]
+  ],
+  "top_confused_pairs": [
+    {
+      "true": "cherry",
+      "pred": "strawberry",
+      "count": 4,
+      "true_total": 67,
+      "rate_of_true": 0.05970149253731343,
+      "pred_total": 68,
+      "rate_of_pred": 0.058823529411764705
+    },
+    {
+      "true": "apple",
+      "pred": "mango",
+      "count": 3,
+      "true_total": 52,
+      "rate_of_true": 0.057692307692307696,
+      "pred_total": 66,
+      "rate_of_pred": 0.045454545454545456
+    },
+    {
+      "true": "kiwi",
+      "pred": "mango",
+      "count": 3,
+      "true_total": 67,
+      "rate_of_true": 0.04477611940298507,
+      "pred_total": 66,
+      "rate_of_pred": 0.045454545454545456
+    },
+    {
+      "true": "apple",
+      "pred": "cherry",
+      "count": 2,
+      "true_total": 52,
+      "rate_of_true": 0.038461538461538464,
+      "pred_total": 62,
+      "rate_of_pred": 0.03225806451612903
+    },
+    {
+      "true": "mango",
+      "pred": "orange",
+      "count": 2,
+      "true_total": 64,
+      "rate_of_true": 0.03125,
+      "pred_total": 63,
+      "rate_of_pred": 0.031746031746031744
+    },
+    {
+      "true": "orange",
+      "pred": "avocado",
+      "count": 2,
+      "true_total": 64,
+      "rate_of_true": 0.03125,
+      "pred_total": 72,
+      "rate_of_pred": 0.027777777777777776
+    },
+    {
+      "true": "cherry",
+      "pred": "avocado",
+      "count": 2,
+      "true_total": 67,
+      "rate_of_true": 0.029850746268656716,
+      "pred_total": 72,
+      "rate_of_pred": 0.027777777777777776
+    },
+    {
+      "true": "pineapple",
+      "pred": "banana",
+      "count": 1,
+      "true_total": 51,
+      "rate_of_true": 0.0196078431372549,
+      "pred_total": 68,
+      "rate_of_pred": 0.014705882352941176
+    }
+  ]
+}

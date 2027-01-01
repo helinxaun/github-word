@@ -1,0 +1,32 @@
+{
+  "attempts": [
+    {
+      "failed_batch_size": 8192,
+      "new_batch_size": 4096,
+      "error": "CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the "
+    },
+    {
+      "failed_batch_size": 4096,
+      "new_batch_size": 2048,
+      "error": "CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the "
+    },
+    {
+      "failed_batch_size": 2048,
+      "new_batch_size": 1024,
+      "error": "CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the "
+    },
+    {
+      "failed_batch_size": 1024,
+      "new_batch_size": 512,
+      "error": "CUDA out of memory. Tried to allocate 392.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of th"
+    },
+    {
+      "failed_batch_size": 512,
+      "new_batch_size": 256,
+      "error": "Caught AcceleratorError in pin memory thread for device 0."
+    }
+  ],
+  "final_batch_size": 256,
+  "epochs_run": 1,
+  "best_val_acc": 0.8482428115015974
+}

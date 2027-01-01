@@ -1,0 +1,118 @@
+{
+  "n_pass": 11,
+  "n_total": 11,
+  "cases": [
+    {
+      "name": "单张正常图片推理",
+      "command": "python 06_inference.py --source D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\demo_images\\0.jpeg --weights D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\models\\resnet18_finetune_best.pth --output D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\results\\inference_robust_single.csv --repeat 20",
+      "returncode": 0,
+      "expected_rc": 0,
+      "expected_text": "Top3:",
+      "pass": true,
+      "output_excerpt": "权重：resnet18_finetune_best.pth（模型 resnet18，输入 224×224）  设备：cuda\n共 1 张图片：成功 1 张，失败 0 张；总耗时 283.3 ms，单张端到端中位时延 8.8 ms\n  0.jpeg                   Top1: apple(苹果) 0.7868  Top2: strawberry(草莓) 0.0360  Top3: mango(芒果) 0.0281\n结果已保存：D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\results\\inference_robust_single.csv",
+      "note": "输出预测类别、置信度与 Top-3，并保存 CSV"
+    },
+    {
+      "name": "文件夹混入损坏图/非图片/异常尺寸图",
+      "command": "python 06_inference.py --source D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_cases\\mixed_folder --weights D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\models\\resnet18_finetune_best.pth --output D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\results\\inference_mixed_test.csv",
+      "returncode": 0,
+      "expected_rc": [
+        0
+      ],
+      "expected_text": "读取失败",
+      "pass": true,
+      "output_excerpt": "权重：resnet18_finetune_best.pth（模型 resnet18，输入 224×224）  设备：cuda\n共 7 张图片：成功 5 张，失败 2 张；总耗时 869.5 ms，平均 124.2 ms/张\n  [跳过] corrupt_truncated.jpg：读取失败(OSError: Truncated File Read)\n  gray_mode.png            Top1: apple(苹果) 0.3201  Top2: watermelon(西瓜) 0.2779  Top3: mango(芒果) 0.1229\n  rgba_alpha.png           Top1: mango(芒果) 0.4348  Top2: apple(苹果) 0.3543  Top3: strawberry(草莓) 0.0411\n  strip_600x20.png         Top1: banana(香蕉) 0.4022  Top2: watermelon(西瓜) 0.2548  Top3: cherry(樱桃) 0.0878\n  tiny_1x1.png             Top1: orange(橙子) 0.3859  Top2: banana(香蕉) 0.1985  Top3: watermelon(西瓜) 0.1931\n  valid_apple.jpg          Top1: mango(芒果) 0.4348  Top2: apple(苹果) 0.3543  Top3: strawberry(草莓) 0.0411\n  [跳过] zero_bytes.jpg：读取失败(UnidentifiedImageError: cannot identify image file 'D:\\\\大数据上机作业\\\\深度学习\\\\课程设计\\\\实验资料\\\\dataset\\\\robustness_c)\n结果已保存：D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\results\\inference_mixed_test.csv",
+      "note": "损坏图跳过并提示，正常图/灰度图/RGBA/1×1/细长条继续处理"
+    },
+    {
+      "name": "输入路径不存在",
+      "command": "python 06_inference.py --source D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\no_such_folder --weights D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\models\\resnet18_finetune_best.pth",
+      "returncode": 2,
+      "expected_rc": 2,
+      "expected_text": "输入路径不存在",
+      "pass": true,
+      "output_excerpt": "[输入错误] 输入路径不存在：D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\no_such_folder",
+      "note": ""
+    },
+    {
+      "name": "权重文件路径错误",
+      "command": "python 06_inference.py --source D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\demo_images\\0.jpeg --weights D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\models\\not_exist_weights.pth",
+      "returncode": 2,
+      "expected_rc": 2,
+      "expected_text": "权重文件不存在",
+      "pass": true,
+      "output_excerpt": "[权重错误] 权重文件不存在：D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\models\\not_exist_weights.pth\n请先运行 03_train.py 训练生成权重，或用 --weights 指定 .pth 文件的正确路径。",
+      "note": ""
+    },
+    {
+      "name": "权重文件损坏",
+      "command": "python 06_inference.py --source D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\demo_images\\0.jpeg --weights D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_cases\\corrupt_weights.pth",
+      "returncode": 2,
+      "expected_rc": 2,
+      "expected_text": "权重文件无法读取",
+      "pass": true,
+      "output_excerpt": "[权重错误] 权重文件无法读取（可能已损坏或不是本项目的检查点）：D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_cases\\corrupt_weights.pth（UnpicklingError: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\nPlease file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: \n\nUnsupported operand 110\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.）",
+      "note": ""
+    },
+    {
+      "name": "文件夹内没有图片",
+      "command": "python 06_inference.py --source D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_cases\\empty_folder --weights D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\outputs\\models\\resnet18_finetune_best.pth",
+      "returncode": 0,
+      "expected_rc": 0,
+      "expected_text": "没有可处理的图片",
+      "pass": true,
+      "output_excerpt": "[提示] 文件夹 D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_cases\\empty_folder 中没有可处理的图片（支持格式：['.bmp', '.jpeg', '.jpg', '.png', '.tif', '.tiff', '.webp']）",
+      "note": ""
+    },
+    {
+      "name": "类别目录缺失",
+      "command": "validate_split_dir(<构造的异常目录>)",
+      "returncode": 0,
+      "expected_rc": 0,
+      "expected_text": "缺少类别文件夹",
+      "pass": true,
+      "output_excerpt": "FileNotFoundError: 数据目录 D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_cases\\broken_dataset_missing\\train 缺少类别文件夹：['watermelon']",
+      "note": "数据加载前即给出明确中文错误"
+    },
+    {
+      "name": "类别目录为空",
+      "command": "validate_split_dir(<构造的异常目录>)",
+      "returncode": 0,
+      "expected_rc": 0,
+      "expected_text": "没有任何图像",
+      "pass": true,
+      "output_excerpt": "RuntimeError: 数据目录 D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\dataset\\robustness_cases\\broken_dataset_empty\\train 中以下类别没有任何图像：['kiwi']",
+      "note": "数据加载前即给出明确中文错误"
+    },
+    {
+      "name": "配置文件不存在",
+      "command": "python 03_train.py --config no_such_config.json",
+      "returncode": 2,
+      "expected_rc": 2,
+      "expected_text": "配置文件不存在",
+      "pass": true,
+      "output_excerpt": "[配置错误] 配置文件不存在：D:\\大数据上机作业\\深度学习\\课程设计\\实验资料\\code\\configs\\no_such_config.json",
+      "note": ""
+    },
+    {
+      "name": "未知配置项",
+      "command": "python 03_train.py --set no_such_param=1",
+      "returncode": 2,
+      "expected_rc": 2,
+      "expected_text": "未知配置项",
+      "pass": true,
+      "output_excerpt": "[配置错误] 未知配置项 --set no_such_param=...（可选：['amp', 'aug', 'batch_size', 'data_dir', 'device', 'dropout', 'dropout_resnet', 'early_stopping_min_delta', 'early_stopping_patience', 'epochs', 'eta_min', 'freeze_backbone', 'image_size', 'label_smoothing', 'lr', 'model', 'momentum', 'num_classes', 'num_workers', 'optimizer', 'pretrained', 'resize_size', 'run_name', 'scheduler', 'seed', 'weight_decay']）",
+      "note": ""
+    },
+    {
+      "name": "显存不足自动降级（batch_size=8192 触发 OOM）",
+      "command": "python 03_train.py --run-name oom_fallback_demo --set model=resnet18 --set pretrained=true --set batch_size=8192 --set epochs=1 --set early_stopping_patience=0 --set num_workers=2",
+      "returncode": 0,
+      "expected_rc": 0,
+      "expected_text": "显存不足",
+      "pass": true,
+      "output_excerpt": "[预训练] 已加载官方 ResNet-18 权重：100 个张量，跳过 2 个\n\n[oom_fallback_demo] 模型=resnet18 pretrained=True freeze=False 参数量=11,181,642 设备=cuda AMP=True\n[oom_fallback_demo] batch=8192 epochs=1 opt=adamw lr=0.0003 wd=0.0001 sched=cosine aug=full ls=0.1 patience=0\n ep         lr train_loss train_acc  val_loss  val_acc   time\n[显存不足] batch_size=8192 时发生 CUDA OOM：CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the \n[显存不足] 已清空显存缓存，降级 batch_size 8192 → 4096 后重试\n[预训练] 已加载官方 ResNet-18 权重：100 个张量，跳过 2 个\n\n[oom_fallback_demo] 模型=resnet18 pretrained=True freeze=False 参数量=11,181,642 设备=cuda AMP=True\n[oom_fallback_demo] batch=4096 epochs=1 opt=adamw lr=0.0003 wd=0.0001 sched=cosine aug=full ls=0.1 patience=0\n ep         lr train_loss train_acc  val_loss  val_acc   time\n[显存不足] batch_size=4096 时发生 CUDA OOM：CUDA out of memory. Tried to allocate 2.81 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the \n[显存不足] 已清空显存缓存，降级 batch_size 4096 → 2048 后重试",
+      "note": "连续 OOM 时清空缓存并将批大小减半重试，直至可训练"
+    }
+  ]
+}
