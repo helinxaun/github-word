@@ -4,7 +4,7 @@
 - **小组成员**：廖子洋（202310060104）、贺林轩（202310060108）、李佳俊（202310060125）
 - **指导教师**：朱辉、雷杰、杨忠菲
 - **完成日期**：2027-01-01
-- **代码仓库**：https://github.com/<请填写实际 GitHub 仓库地址>/fruit-classification-cnn（提交前请替换为实际仓库地址，见文末“上传 GitHub”）
+- **代码仓库**：https://github.com/helinxaun/github-word（main 分支已包含本目录全部内容）
 
 ## 一、项目概述
 
@@ -172,18 +172,17 @@ python 08_make_diagrams.py && python make_formula_assets.py && python 09_build_r
 - 预训练权重：torchvision 官方 ResNet-18 ImageNet 权重（https://download.pytorch.org/models/resnet18-f37072fd.pth）；网络结构（LeNet-5、ResNet-18）为自行实现，未调用 `torchvision.models` / `timm.create_model()` 高层接口；
 - 参考文献见报告“参考文献”部分（LeCun 1998、He 2016、Loshchilov 2019 等 16 篇）。
 
-## 九、上传 GitHub（提交前操作）
+## 九、仓库与更新方式
 
-当前环境未配置 GitHub 账号与仓库，代码已整理为可直接上传的结构，请按以下步骤推送并将仓库链接填入报告 `code/09_build_report.py` 顶部的 `GITHUB_URL` 后重新运行 `python 09_build_report.py`：
+本项目已推送至 GitHub 仓库：https://github.com/helinxaun/github-word（`main` 分支）。其中：
+
+- 已提交：`code/`、`dataset/`（原始压缩包与解压目录、划分后的数据、演示图片与测试样例）、`outputs/`（图表、日志、结果、两个主模型最优权重）、`README.md`、`requirements.txt`、`.gitignore` 以及课程设计报告 docx/pdf；
+- 未提交（见 `.gitignore`）：对照实验的中间权重 `outputs/models/exp_*.pth`（约 800 MB，可由 `python 04_experiments.py` 断点续跑复现）、Python 缓存与临时文件；
+- 若本地修改了代码或重新生成了报告，可执行以下命令同步到仓库：
 
 ```bash
 cd 实验资料
-git init
-git add .
-git commit -m "深度学习课程设计：基于卷积神经网络的水果图像分类"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/fruit-classification-cnn.git
-git push -u origin main
+git add -A
+git commit -m "更新说明"
+git push
 ```
-
-> 说明：`dataset/raw/` 为原始压缩包与解压文件（约 190 MB），`dataset/processed/` 为划分后的数据，可按需保留或加入 `.gitignore`；权重文件 `outputs/models/resnet18_finetune_best.pth` 约 43 MB，低于 GitHub 单文件 100 MB 限制，可直接提交。

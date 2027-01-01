@@ -340,7 +340,7 @@ def ch3(doc, D):
 # ===========================================================================
 # 四、模型训练与实验结果分析
 # ===========================================================================
-GITHUB_URL = "https://github.com/<请填写实际 GitHub 仓库地址>/fruit-classification-cnn"
+GITHUB_URL = "https://github.com/helinxaun/github-word"
 
 ABL_GROUP_CN = {"base": "参考配置", "lr": "学习率", "batch": "批大小", "opt": "优化器与正则化",
                 "aug": "数据增强", "pre": "预训练与冻结策略"}
